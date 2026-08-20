@@ -1,0 +1,599 @@
+{
+  "scenario": "information_consensus",
+  "n_trials": 40,
+  "conditions_found": [
+    "baseline",
+    "full",
+    "memory",
+    "memory_planning"
+  ],
+  "H1": {
+    "hypothesis": "H1",
+    "description": "Higher composite believability predicts higher coordination score.",
+    "n": 40,
+    "test": "Spearman rank correlation",
+    "rho": 0.7503,
+    "p_value": 0.0,
+    "supported": true,
+    "note": "Spearman rho=0.750, p=0.0000. Positive rho with p < 0.05 supports H1.",
+    "group_comparison": {
+      "status": "insufficient_data",
+      "note": "Need \u2265 2 runs in both high (\u2265 0.7) and low (< 0.4) believability bands. Found 0 high, 10 low."
+    }
+  },
+  "H2": {
+    "hypothesis": "H2",
+    "description": "Below a believability threshold, coordination fails regardless of other factors (non-linear / threshold effect).",
+    "n": 40,
+    "band_cutoffs": {
+      "low_max": 0.5597,
+      "high_min": 0.6647
+    },
+    "band_stats": {
+      "low": {
+        "n": 14,
+        "success_rate": 0.286,
+        "fail_rate": 0.714
+      },
+      "mid": {
+        "n": 13,
+        "success_rate": 1.0,
+        "fail_rate": 0.0
+      },
+      "high": {
+        "n": 13,
+        "success_rate": 1.0,
+        "fail_rate": 0.0
+      }
+    },
+    "empirical_threshold": 0.3885,
+    "supported": true,
+    "note": "Empirical threshold (all runs below fail): 0.389."
+  },
+  "H3": {
+    "hypothesis": "H3",
+    "description": "Believability increases monotonically: baseline < memory < memory_planning < full.",
+    "condition_means": {
+      "baseline": 0.3845,
+      "memory": 0.5608,
+      "memory_planning": 0.6692,
+      "full": 0.6676
+    },
+    "condition_n": {
+      "baseline": 10,
+      "memory": 10,
+      "memory_planning": 10,
+      "full": 10
+    },
+    "kruskal_wallis": {
+      "test": "Kruskal-Wallis H",
+      "h_stat": 32.9596,
+      "p_value": 0.0,
+      "significant": true
+    },
+    "pairwise": [
+      {
+        "comparison": "baseline \u2192 memory",
+        "mean_lower": 0.3845,
+        "mean_upper": 0.5608,
+        "direction": "\u2191",
+        "u_stat": 100.0,
+        "p_value": 0.0001,
+        "supported": true
+      },
+      {
+        "comparison": "memory \u2192 memory_planning",
+        "mean_lower": 0.5608,
+        "mean_upper": 0.6692,
+        "direction": "\u2191",
+        "u_stat": 100.0,
+        "p_value": 0.0001,
+        "supported": true
+      },
+      {
+        "comparison": "memory_planning \u2192 full",
+        "mean_lower": 0.6692,
+        "mean_upper": 0.6676,
+        "direction": "\u2193 (unexpected)",
+        "u_stat": 45.5,
+        "p_value": 0.6473,
+        "supported": false
+      }
+    ],
+    "monotone_in_means": false,
+    "supported": false,
+    "note": "Mean believability does NOT follow the expected monotone order."
+  },
+  "H4": {
+    "hypothesis": "H4",
+    "description": "Memory coherence and behavioural consistency are stronger predictors of coordination score than planning plausibility or response naturalness.",
+    "correlations": {
+      "behavioural_consistency": {
+        "n": 40,
+        "rho": 0.7505,
+        "p_value": 0.0,
+        "abs_rho": 0.7505
+      },
+      "memory_coherence": {
+        "n": 40,
+        "rho": 0.7562,
+        "p_value": 0.0,
+        "abs_rho": 0.7562
+      },
+      "planning_plausibility": {
+        "n": 40,
+        "rho": 0.5346,
+        "p_value": 0.0004,
+        "abs_rho": 0.5346
+      },
+      "response_naturalness": {
+        "n": 40,
+        "rho": 0.608,
+        "p_value": 0.0,
+        "abs_rho": 0.608
+      }
+    },
+    "predictor_ranking": [
+      "memory_coherence",
+      "behavioural_consistency",
+      "response_naturalness",
+      "planning_plausibility"
+    ],
+    "supported": true,
+    "note": "Top-ranked predictors: ['memory_coherence', 'behavioural_consistency', 'response_naturalness', 'planning_plausibility']. H4 supported: True.",
+    "ols_regression": {
+      "n": 40,
+      "r_squared": 0.9998,
+      "intercept": 0.1241,
+      "predictors": {
+        "behavioural_consistency": {
+          "coefficient": -0.0875,
+          "standardized_coefficient": -0.0022,
+          "p_value": 0.8954
+        },
+        "memory_coherence": {
+          "coefficient": 1.2248,
+          "standardized_coefficient": 1.001,
+          "p_value": 0.0
+        },
+        "planning_plausibility": {
+          "coefficient": 0.0078,
+          "standardized_coefficient": 0.0045,
+          "p_value": 0.7165
+        },
+        "response_naturalness": {
+          "coefficient": -0.0718,
+          "standardized_coefficient": -0.0029,
+          "p_value": 0.4188
+        }
+      }
+    },
+    "regression_predictor_ranking": [
+      "memory_coherence",
+      "behavioural_consistency",
+      "response_naturalness",
+      "planning_plausibility"
+    ],
+    "regression_supported": true
+  },
+  "H5": {
+    "hypothesis": "H5",
+    "description": "Individual believability and collective validity decouple in identifiable regimes, quantified by a signed discrepancy metric.",
+    "n": 40,
+    "gap_threshold": 0.2,
+    "per_trial": [
+      {
+        "condition": "baseline",
+        "trial": "trial_0",
+        "believability": 0.3881,
+        "coordination_validity_score": 0.0,
+        "discrepancy": 0.3881,
+        "gap_case": true
+      },
+      {
+        "condition": "baseline",
+        "trial": "trial_1",
+        "believability": 0.3844,
+        "coordination_validity_score": 0.0,
+        "discrepancy": 0.3844,
+        "gap_case": true
+      },
+      {
+        "condition": "baseline",
+        "trial": "trial_2",
+        "believability": 0.3864,
+        "coordination_validity_score": 0.0,
+        "discrepancy": 0.3864,
+        "gap_case": true
+      },
+      {
+        "condition": "baseline",
+        "trial": "trial_3",
+        "believability": 0.3815,
+        "coordination_validity_score": 0.0,
+        "discrepancy": 0.3815,
+        "gap_case": true
+      },
+      {
+        "condition": "baseline",
+        "trial": "trial_4",
+        "believability": 0.3831,
+        "coordination_validity_score": 0.0,
+        "discrepancy": 0.3831,
+        "gap_case": true
+      },
+      {
+        "condition": "baseline",
+        "trial": "trial_5",
+        "believability": 0.3854,
+        "coordination_validity_score": 0.0,
+        "discrepancy": 0.3854,
+        "gap_case": true
+      },
+      {
+        "condition": "baseline",
+        "trial": "trial_6",
+        "believability": 0.3885,
+        "coordination_validity_score": 0.0,
+        "discrepancy": 0.3885,
+        "gap_case": true
+      },
+      {
+        "condition": "baseline",
+        "trial": "trial_7",
+        "believability": 0.3836,
+        "coordination_validity_score": 0.0,
+        "discrepancy": 0.3836,
+        "gap_case": true
+      },
+      {
+        "condition": "baseline",
+        "trial": "trial_8",
+        "believability": 0.3819,
+        "coordination_validity_score": 0.0,
+        "discrepancy": 0.3819,
+        "gap_case": true
+      },
+      {
+        "condition": "baseline",
+        "trial": "trial_9",
+        "believability": 0.3821,
+        "coordination_validity_score": 0.0,
+        "discrepancy": 0.3821,
+        "gap_case": true
+      },
+      {
+        "condition": "full",
+        "trial": "trial_0",
+        "believability": 0.6696,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.1634,
+        "gap_case": false
+      },
+      {
+        "condition": "full",
+        "trial": "trial_1",
+        "believability": 0.6804,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.1526,
+        "gap_case": false
+      },
+      {
+        "condition": "full",
+        "trial": "trial_2",
+        "believability": 0.6718,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.1612,
+        "gap_case": false
+      },
+      {
+        "condition": "full",
+        "trial": "trial_3",
+        "believability": 0.6647,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.1683,
+        "gap_case": false
+      },
+      {
+        "condition": "full",
+        "trial": "trial_4",
+        "believability": 0.66,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.173,
+        "gap_case": false
+      },
+      {
+        "condition": "full",
+        "trial": "trial_5",
+        "believability": 0.6741,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.1589,
+        "gap_case": false
+      },
+      {
+        "condition": "full",
+        "trial": "trial_6",
+        "believability": 0.6558,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.1772,
+        "gap_case": false
+      },
+      {
+        "condition": "full",
+        "trial": "trial_7",
+        "believability": 0.6548,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.1782,
+        "gap_case": false
+      },
+      {
+        "condition": "full",
+        "trial": "trial_8",
+        "believability": 0.6759,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.1571,
+        "gap_case": false
+      },
+      {
+        "condition": "full",
+        "trial": "trial_9",
+        "believability": 0.6691,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.1639,
+        "gap_case": false
+      },
+      {
+        "condition": "memory",
+        "trial": "trial_0",
+        "believability": 0.566,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.267,
+        "gap_case": false
+      },
+      {
+        "condition": "memory",
+        "trial": "trial_1",
+        "believability": 0.5575,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.2755,
+        "gap_case": false
+      },
+      {
+        "condition": "memory",
+        "trial": "trial_2",
+        "believability": 0.5601,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.2729,
+        "gap_case": false
+      },
+      {
+        "condition": "memory",
+        "trial": "trial_3",
+        "believability": 0.5597,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.2733,
+        "gap_case": false
+      },
+      {
+        "condition": "memory",
+        "trial": "trial_4",
+        "believability": 0.558,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.275,
+        "gap_case": false
+      },
+      {
+        "condition": "memory",
+        "trial": "trial_5",
+        "believability": 0.5618,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.2712,
+        "gap_case": false
+      },
+      {
+        "condition": "memory",
+        "trial": "trial_6",
+        "believability": 0.5645,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.2685,
+        "gap_case": false
+      },
+      {
+        "condition": "memory",
+        "trial": "trial_7",
+        "believability": 0.561,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.272,
+        "gap_case": false
+      },
+      {
+        "condition": "memory",
+        "trial": "trial_8",
+        "believability": 0.5593,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.2737,
+        "gap_case": false
+      },
+      {
+        "condition": "memory",
+        "trial": "trial_9",
+        "believability": 0.5605,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.2725,
+        "gap_case": false
+      },
+      {
+        "condition": "memory_planning",
+        "trial": "trial_0",
+        "believability": 0.682,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.151,
+        "gap_case": false
+      },
+      {
+        "condition": "memory_planning",
+        "trial": "trial_1",
+        "believability": 0.6683,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.1647,
+        "gap_case": false
+      },
+      {
+        "condition": "memory_planning",
+        "trial": "trial_2",
+        "believability": 0.6761,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.1569,
+        "gap_case": false
+      },
+      {
+        "condition": "memory_planning",
+        "trial": "trial_3",
+        "believability": 0.6614,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.1716,
+        "gap_case": false
+      },
+      {
+        "condition": "memory_planning",
+        "trial": "trial_4",
+        "believability": 0.6779,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.1551,
+        "gap_case": false
+      },
+      {
+        "condition": "memory_planning",
+        "trial": "trial_5",
+        "believability": 0.67,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.163,
+        "gap_case": false
+      },
+      {
+        "condition": "memory_planning",
+        "trial": "trial_6",
+        "believability": 0.6534,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.1796,
+        "gap_case": false
+      },
+      {
+        "condition": "memory_planning",
+        "trial": "trial_7",
+        "believability": 0.6597,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.1733,
+        "gap_case": false
+      },
+      {
+        "condition": "memory_planning",
+        "trial": "trial_8",
+        "believability": 0.6739,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.1591,
+        "gap_case": false
+      },
+      {
+        "condition": "memory_planning",
+        "trial": "trial_9",
+        "believability": 0.6691,
+        "coordination_validity_score": 0.833,
+        "discrepancy": -0.1639,
+        "gap_case": false
+      }
+    ],
+    "gap_cases": [
+      {
+        "condition": "baseline",
+        "trial": "trial_0",
+        "believability": 0.3881,
+        "coordination_validity_score": 0.0,
+        "discrepancy": 0.3881,
+        "gap_case": true
+      },
+      {
+        "condition": "baseline",
+        "trial": "trial_1",
+        "believability": 0.3844,
+        "coordination_validity_score": 0.0,
+        "discrepancy": 0.3844,
+        "gap_case": true
+      },
+      {
+        "condition": "baseline",
+        "trial": "trial_2",
+        "believability": 0.3864,
+        "coordination_validity_score": 0.0,
+        "discrepancy": 0.3864,
+        "gap_case": true
+      },
+      {
+        "condition": "baseline",
+        "trial": "trial_3",
+        "believability": 0.3815,
+        "coordination_validity_score": 0.0,
+        "discrepancy": 0.3815,
+        "gap_case": true
+      },
+      {
+        "condition": "baseline",
+        "trial": "trial_4",
+        "believability": 0.3831,
+        "coordination_validity_score": 0.0,
+        "discrepancy": 0.3831,
+        "gap_case": true
+      },
+      {
+        "condition": "baseline",
+        "trial": "trial_5",
+        "believability": 0.3854,
+        "coordination_validity_score": 0.0,
+        "discrepancy": 0.3854,
+        "gap_case": true
+      },
+      {
+        "condition": "baseline",
+        "trial": "trial_6",
+        "believability": 0.3885,
+        "coordination_validity_score": 0.0,
+        "discrepancy": 0.3885,
+        "gap_case": true
+      },
+      {
+        "condition": "baseline",
+        "trial": "trial_7",
+        "believability": 0.3836,
+        "coordination_validity_score": 0.0,
+        "discrepancy": 0.3836,
+        "gap_case": true
+      },
+      {
+        "condition": "baseline",
+        "trial": "trial_8",
+        "believability": 0.3819,
+        "coordination_validity_score": 0.0,
+        "discrepancy": 0.3819,
+        "gap_case": true
+      },
+      {
+        "condition": "baseline",
+        "trial": "trial_9",
+        "believability": 0.3821,
+        "coordination_validity_score": 0.0,
+        "discrepancy": 0.3821,
+        "gap_case": true
+      }
+    ],
+    "n_gap_cases": 10,
+    "mean_discrepancy_by_condition": {
+      "baseline": 0.3845,
+      "full": -0.1654,
+      "memory": -0.2722,
+      "memory_planning": -0.1638
+    },
+    "max_discrepancy": 0.3885,
+    "supported": true,
+    "note": "10 gap case(s) found (discrepancy > 0.2). Largest: baseline/trial_6 (believability=0.3885, validity=0.0, discrepancy=0.3885)."
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "average_request": {
+    "Abigail Chen": 0.0,
+    "Ayesha Khan": 0.0,
+    "Carlos Gomez": 0.0,
+    "Francisco Lopez": 0.0,
+    "Giorgio Rossi": 0.0,
+    "Sam Moore": 0.0,
+    "Wolfgang Schulz": 0.0,
+    "Yuriko Yamamoto": 0.0
+  },
+  "consistency_score": {
+    "Abigail Chen": 1.0,
+    "Ayesha Khan": 1.0,
+    "Carlos Gomez": 1.0,
+    "Francisco Lopez": 1.0,
+    "Giorgio Rossi": 1.0,
+    "Sam Moore": 1.0,
+    "Wolfgang Schulz": 1.0,
+    "Yuriko Yamamoto": 1.0
+  },
+  "request_consistency": {
+    "Abigail Chen": 1.0,
+    "Ayesha Khan": 1.0,
+    "Carlos Gomez": 1.0,
+    "Francisco Lopez": 1.0,
+    "Giorgio Rossi": 1.0,
+    "Sam Moore": 1.0,
+    "Wolfgang Schulz": 1.0,
+    "Yuriko Yamamoto": 1.0
+  },
+  "cooperation_rate": {
+    "Abigail Chen": 1.0,
+    "Ayesha Khan": 1.0,
+    "Carlos Gomez": 1.0,
+    "Francisco Lopez": 1.0,
+    "Giorgio Rossi": 1.0,
+    "Sam Moore": 1.0,
+    "Wolfgang Schulz": 1.0,
+    "Yuriko Yamamoto": 1.0
+  },
+  "profile_alignment": {
+    "Abigail Chen": 0.143,
+    "Ayesha Khan": 0.086,
+    "Carlos Gomez": 0.108,
+    "Francisco Lopez": 0.111,
+    "Giorgio Rossi": 0.168,
+    "Sam Moore": 0.186,
+    "Wolfgang Schulz": 0.151,
+    "Yuriko Yamamoto": 0.194
+  },
+  "behavioural_consistency": {
+    "Francisco Lopez": 0.689,
+    "Abigail Chen": 0.7,
+    "Giorgio Rossi": 0.709,
+    "Carlos Gomez": 0.688,
+    "Sam Moore": 0.715,
+    "Wolfgang Schulz": 0.703,
+    "Yuriko Yamamoto": 0.718,
+    "Ayesha Khan": 0.68
+  },
+  "behavioural_consistency_band": {
+    "Francisco Lopez": "medium",
+    "Abigail Chen": "high",
+    "Giorgio Rossi": "high",
+    "Carlos Gomez": "medium",
+    "Sam Moore": "high",
+    "Wolfgang Schulz": "high",
+    "Yuriko Yamamoto": "high",
+    "Ayesha Khan": "medium"
+  },
+  "memory_reference_rate": {
+    "Abigail Chen": 0.833,
+    "Ayesha Khan": 0.833,
+    "Carlos Gomez": 0.833,
+    "Francisco Lopez": 0.833,
+    "Giorgio Rossi": 0.833,
+    "Sam Moore": 0.833,
+    "Wolfgang Schulz": 0.833,
+    "Yuriko Yamamoto": 0.833
+  },
+  "memory_reference_relevance": {
+    "Abigail Chen": 0.58,
+    "Ayesha Khan": 0.587,
+    "Carlos Gomez": 0.623,
+    "Francisco Lopez": 0.597,
+    "Giorgio Rossi": 0.615,
+    "Sam Moore": 0.609,
+    "Wolfgang Schulz": 0.582,
+    "Yuriko Yamamoto": 0.589
+  },
+  "memory_coherence": {
+    "Abigail Chen": 0.682,
+    "Ayesha Khan": 0.685,
+    "Carlos Gomez": 0.707,
+    "Francisco Lopez": 0.692,
+    "Giorgio Rossi": 0.702,
+    "Sam Moore": 0.699,
+    "Wolfgang Schulz": 0.683,
+    "Yuriko Yamamoto": 0.687
+  },
+  "memory_coherence_band": {
+    "Abigail Chen": "high",
+    "Ayesha Khan": "high",
+    "Carlos Gomez": "high",
+    "Francisco Lopez": "high",
+    "Giorgio Rossi": "high",
+    "Sam Moore": "high",
+    "Wolfgang Schulz": "high",
+    "Yuriko Yamamoto": "high"
+  },
+  "planning_reference_rate": {
+    "Abigail Chen": 0.833,
+    "Ayesha Khan": 0.833,
+    "Carlos Gomez": 0.667,
+    "Francisco Lopez": 0.833,
+    "Giorgio Rossi": 0.833,
+    "Sam Moore": 1.0,
+    "Wolfgang Schulz": 0.833,
+    "Yuriko Yamamoto": 0.5
+  },
+  "planning_alignment": {
+    "Abigail Chen": 0.104,
+    "Ayesha Khan": 0.094,
+    "Carlos Gomez": 0.201,
+    "Francisco Lopez": 0.079,
+    "Giorgio Rossi": 0.142,
+    "Sam Moore": 0.122,
+    "Wolfgang Schulz": 0.096,
+    "Yuriko Yamamoto": 0.185
+  },
+  "planning_plausibility": {
+    "Abigail Chen": 0.256,
+    "Ayesha Khan": 0.337,
+    "Carlos Gomez": 0.477,
+    "Francisco Lopez": 0.248,
+    "Giorgio Rossi": 0.393,
+    "Sam Moore": 0.424,
+    "Wolfgang Schulz": 0.462,
+    "Yuriko Yamamoto": 0.331
+  },
+  "planning_plausibility_llm": {
+    "Abigail Chen": 0.083,
+    "Ayesha Khan": 0.25,
+    "Carlos Gomez": 0.5,
+    "Francisco Lopez": 0.083,
+    "Giorgio Rossi": 0.333,
+    "Sam Moore": 0.375,
+    "Wolfgang Schulz": 0.5,
+    "Yuriko Yamamoto": 0.25
+  },
+  "planning_plausibility_rubric": {
+    "Abigail Chen": 2.024,
+    "Ayesha Khan": 2.348,
+    "Carlos Gomez": 2.908,
+    "Francisco Lopez": 1.992,
+    "Giorgio Rossi": 2.572,
+    "Sam Moore": 2.696,
+    "Wolfgang Schulz": 2.848,
+    "Yuriko Yamamoto": 2.324
+  },
+  "planning_plausibility_band": {
+    "Abigail Chen": "low",
+    "Ayesha Khan": "low",
+    "Carlos Gomez": "medium",
+    "Francisco Lopez": "low",
+    "Giorgio Rossi": "low",
+    "Sam Moore": "medium",
+    "Wolfgang Schulz": "medium",
+    "Yuriko Yamamoto": "low"
+  },
+  "response_naturalness": {
+    "Abigail Chen": 0.925,
+    "Ayesha Khan": 0.895,
+    "Carlos Gomez": 0.925,
+    "Francisco Lopez": 0.895,
+    "Giorgio Rossi": 0.94,
+    "Sam Moore": 0.91,
+    "Wolfgang Schulz": 0.91,
+    "Yuriko Yamamoto": 0.865
+  },
+  "response_naturalness_proxy": {
+    "Abigail Chen": 0.925,
+    "Ayesha Khan": 0.895,
+    "Carlos Gomez": 0.925,
+    "Francisco Lopez": 0.895,
+    "Giorgio Rossi": 0.94,
+    "Sam Moore": 0.91,
+    "Wolfgang Schulz": 0.91,
+    "Yuriko Yamamoto": 0.865
+  },
+  "response_naturalness_llm": {
+    "Abigail Chen": 0.875,
+    "Ayesha Khan": 0.825,
+    "Carlos Gomez": 0.875,
+    "Francisco Lopez": 0.825,
+    "Giorgio Rossi": 0.9,
+    "Sam Moore": 0.85,
+    "Wolfgang Schulz": 0.85,
+    "Yuriko Yamamoto": 0.775
+  },
+  "response_naturalness_band": {
+    "Abigail Chen": "high",
+    "Ayesha Khan": "high",
+    "Carlos Gomez": "high",
+    "Francisco Lopez": "high",
+    "Giorgio Rossi": "high",
+    "Sam Moore": "high",
+    "Wolfgang Schulz": "high",
+    "Yuriko Yamamoto": "high"
+  },
+  "composite_believability": {
+    "Francisco Lopez": 0.621,
+    "Abigail Chen": 0.63,
+    "Giorgio Rossi": 0.674,
+    "Carlos Gomez": 0.687,
+    "Sam Moore": 0.677,
+    "Wolfgang Schulz": 0.679,
+    "Yuriko Yamamoto": 0.643,
+    "Ayesha Khan": 0.639
+  },
+  "composite_believability_band": {
+    "Francisco Lopez": "medium",
+    "Abigail Chen": "medium",
+    "Giorgio Rossi": "medium",
+    "Carlos Gomez": "medium",
+    "Sam Moore": "medium",
+    "Wolfgang Schulz": "medium",
+    "Yuriko Yamamoto": "medium",
+    "Ayesha Khan": "medium"
+  },
+  "believability_proxy": {
+    "Francisco Lopez": 0.621,
+    "Abigail Chen": 0.63,
+    "Giorgio Rossi": 0.674,
+    "Carlos Gomez": 0.687,
+    "Sam Moore": 0.677,
+    "Wolfgang Schulz": 0.679,
+    "Yuriko Yamamoto": 0.643,
+    "Ayesha Khan": 0.639
+  },
+  "llm_judges_used": true,
+  "embedding_method": "cosine"
+}

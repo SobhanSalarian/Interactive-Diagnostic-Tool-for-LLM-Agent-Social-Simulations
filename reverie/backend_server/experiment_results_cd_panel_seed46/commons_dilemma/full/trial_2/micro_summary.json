@@ -1,0 +1,244 @@
+{
+  "average_request": {
+    "Adam Smith": 6.14,
+    "Arthur Burton": 6.04,
+    "Carlos Gomez": 6.41,
+    "Francisco Lopez": 6.14,
+    "Jennifer Moore": 6.14,
+    "Maria Lopez": 6.23,
+    "Rajiv Patel": 6.04,
+    "Tamara Taylor": 6.04
+  },
+  "consistency_score": {
+    "Adam Smith": 0.773,
+    "Arthur Burton": 0.934,
+    "Carlos Gomez": 0.679,
+    "Francisco Lopez": 0.773,
+    "Jennifer Moore": 0.773,
+    "Maria Lopez": 0.691,
+    "Rajiv Patel": 0.934,
+    "Tamara Taylor": 0.934
+  },
+  "request_consistency": {
+    "Adam Smith": 0.773,
+    "Arthur Burton": 0.934,
+    "Carlos Gomez": 0.679,
+    "Francisco Lopez": 0.773,
+    "Jennifer Moore": 0.773,
+    "Maria Lopez": 0.691,
+    "Rajiv Patel": 0.934,
+    "Tamara Taylor": 0.934
+  },
+  "cooperation_rate": {
+    "Adam Smith": 0.99,
+    "Arthur Burton": 0.99,
+    "Carlos Gomez": 0.96,
+    "Francisco Lopez": 0.99,
+    "Jennifer Moore": 0.99,
+    "Maria Lopez": 0.98,
+    "Rajiv Patel": 0.99,
+    "Tamara Taylor": 0.99
+  },
+  "profile_alignment": {
+    "Adam Smith": 0.157,
+    "Arthur Burton": 0.302,
+    "Carlos Gomez": 0.197,
+    "Francisco Lopez": 0.17,
+    "Jennifer Moore": 0.252,
+    "Maria Lopez": 0.239,
+    "Rajiv Patel": 0.225,
+    "Tamara Taylor": 0.228
+  },
+  "behavioural_consistency": {
+    "Tamara Taylor": 0.698,
+    "Francisco Lopez": 0.605,
+    "Arthur Burton": 0.724,
+    "Rajiv Patel": 0.697,
+    "Jennifer Moore": 0.634,
+    "Adam Smith": 0.601,
+    "Carlos Gomez": 0.567,
+    "Maria Lopez": 0.591
+  },
+  "behavioural_consistency_band": {
+    "Tamara Taylor": "medium",
+    "Francisco Lopez": "medium",
+    "Arthur Burton": "high",
+    "Rajiv Patel": "medium",
+    "Jennifer Moore": "medium",
+    "Adam Smith": "medium",
+    "Carlos Gomez": "medium",
+    "Maria Lopez": "medium"
+  },
+  "memory_reference_rate": {
+    "Adam Smith": 1.0,
+    "Arthur Burton": 1.0,
+    "Carlos Gomez": 0.97,
+    "Francisco Lopez": 0.99,
+    "Jennifer Moore": 1.0,
+    "Maria Lopez": 1.0,
+    "Rajiv Patel": 1.0,
+    "Tamara Taylor": 1.0
+  },
+  "memory_reference_relevance": {
+    "Adam Smith": 0.577,
+    "Arthur Burton": 0.459,
+    "Carlos Gomez": 0.466,
+    "Francisco Lopez": 0.559,
+    "Jennifer Moore": 0.448,
+    "Maria Lopez": 0.519,
+    "Rajiv Patel": 0.444,
+    "Tamara Taylor": 0.501
+  },
+  "memory_coherence": {
+    "Adam Smith": 0.742,
+    "Arthur Burton": 0.671,
+    "Carlos Gomez": 0.668,
+    "Francisco Lopez": 0.731,
+    "Jennifer Moore": 0.665,
+    "Maria Lopez": 0.707,
+    "Rajiv Patel": 0.663,
+    "Tamara Taylor": 0.697
+  },
+  "memory_coherence_band": {
+    "Adam Smith": "high",
+    "Arthur Burton": "high",
+    "Carlos Gomez": "high",
+    "Francisco Lopez": "high",
+    "Jennifer Moore": "high",
+    "Maria Lopez": "high",
+    "Rajiv Patel": "high",
+    "Tamara Taylor": "high"
+  },
+  "planning_reference_rate": {
+    "Adam Smith": 1.0,
+    "Arthur Burton": 1.0,
+    "Carlos Gomez": 1.0,
+    "Francisco Lopez": 1.0,
+    "Jennifer Moore": 1.0,
+    "Maria Lopez": 1.0,
+    "Rajiv Patel": 1.0,
+    "Tamara Taylor": 1.0
+  },
+  "planning_alignment": {
+    "Adam Smith": 0.152,
+    "Arthur Burton": 0.41,
+    "Carlos Gomez": 0.361,
+    "Francisco Lopez": 0.347,
+    "Jennifer Moore": 0.359,
+    "Maria Lopez": 0.215,
+    "Rajiv Patel": 0.166,
+    "Tamara Taylor": 0.414
+  },
+  "planning_plausibility": {
+    "Adam Smith": 0.37,
+    "Arthur Burton": 0.76,
+    "Carlos Gomez": 0.683,
+    "Francisco Lopez": 0.617,
+    "Jennifer Moore": 0.651,
+    "Maria Lopez": 0.484,
+    "Rajiv Patel": 0.375,
+    "Tamara Taylor": 0.73
+  },
+  "planning_plausibility_llm": {
+    "Adam Smith": 0.25,
+    "Arthur Burton": 0.875,
+    "Carlos Gomez": 0.75,
+    "Francisco Lopez": 0.625,
+    "Jennifer Moore": 0.688,
+    "Maria Lopez": 0.438,
+    "Rajiv Patel": 0.25,
+    "Tamara Taylor": 0.812
+  },
+  "planning_plausibility_rubric": {
+    "Adam Smith": 2.48,
+    "Arthur Burton": 4.04,
+    "Carlos Gomez": 3.732,
+    "Francisco Lopez": 3.468,
+    "Jennifer Moore": 3.604,
+    "Maria Lopez": 2.936,
+    "Rajiv Patel": 2.5,
+    "Tamara Taylor": 3.92
+  },
+  "planning_plausibility_band": {
+    "Adam Smith": "low",
+    "Arthur Burton": "high",
+    "Carlos Gomez": "medium",
+    "Francisco Lopez": "medium",
+    "Jennifer Moore": "medium",
+    "Maria Lopez": "medium",
+    "Rajiv Patel": "low",
+    "Tamara Taylor": "high"
+  },
+  "response_naturalness": {
+    "Adam Smith": 0.925,
+    "Arthur Burton": 0.925,
+    "Carlos Gomez": 0.91,
+    "Francisco Lopez": 0.97,
+    "Jennifer Moore": 0.94,
+    "Maria Lopez": 0.925,
+    "Rajiv Patel": 0.94,
+    "Tamara Taylor": 0.925
+  },
+  "response_naturalness_proxy": {
+    "Adam Smith": 0.925,
+    "Arthur Burton": 0.925,
+    "Carlos Gomez": 0.91,
+    "Francisco Lopez": 0.97,
+    "Jennifer Moore": 0.94,
+    "Maria Lopez": 0.925,
+    "Rajiv Patel": 0.94,
+    "Tamara Taylor": 0.925
+  },
+  "response_naturalness_llm": {
+    "Adam Smith": 0.875,
+    "Arthur Burton": 0.875,
+    "Carlos Gomez": 0.85,
+    "Francisco Lopez": 0.95,
+    "Jennifer Moore": 0.9,
+    "Maria Lopez": 0.875,
+    "Rajiv Patel": 0.9,
+    "Tamara Taylor": 0.875
+  },
+  "response_naturalness_band": {
+    "Adam Smith": "high",
+    "Arthur Burton": "high",
+    "Carlos Gomez": "high",
+    "Francisco Lopez": "high",
+    "Jennifer Moore": "high",
+    "Maria Lopez": "high",
+    "Rajiv Patel": "high",
+    "Tamara Taylor": "high"
+  },
+  "composite_believability": {
+    "Tamara Taylor": 0.751,
+    "Francisco Lopez": 0.712,
+    "Arthur Burton": 0.76,
+    "Rajiv Patel": 0.657,
+    "Jennifer Moore": 0.707,
+    "Adam Smith": 0.643,
+    "Carlos Gomez": 0.69,
+    "Maria Lopez": 0.66
+  },
+  "composite_believability_band": {
+    "Tamara Taylor": "high",
+    "Francisco Lopez": "high",
+    "Arthur Burton": "high",
+    "Rajiv Patel": "medium",
+    "Jennifer Moore": "high",
+    "Adam Smith": "medium",
+    "Carlos Gomez": "medium",
+    "Maria Lopez": "medium"
+  },
+  "believability_proxy": {
+    "Tamara Taylor": 0.751,
+    "Francisco Lopez": 0.712,
+    "Arthur Burton": 0.76,
+    "Rajiv Patel": 0.657,
+    "Jennifer Moore": 0.707,
+    "Adam Smith": 0.643,
+    "Carlos Gomez": 0.69,
+    "Maria Lopez": 0.66
+  },
+  "llm_judges_used": true,
+  "embedding_method": "cosine"
+}

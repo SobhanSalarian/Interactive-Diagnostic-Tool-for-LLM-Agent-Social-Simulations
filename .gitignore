@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Django
+environment/frontend_server/db.sqlite3
+
+# Third-party map/sprite asset pack (paid RPG Maker tileset; also hits Windows'
+# MAX_PATH limit on `git add`). Not used by the dashboard — only by the live
+# simulation engine (maze.py/reverie.py) and the Django frontend visualizer.
+environment/frontend_server/static_dirs/assets/
+
+# Streamlit
+.streamlit/secrets.toml

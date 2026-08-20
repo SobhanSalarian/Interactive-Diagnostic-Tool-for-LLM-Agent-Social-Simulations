@@ -1,0 +1,85 @@
+==============================================================
+MRes HYPOTHESIS TEST REPORT
+==============================================================
+Scenario        : information_consensus
+Trials analysed : 40
+Conditions found: baseline, full, memory, memory_planning
+
+==============================================================
+H1: Higher composite believability predicts higher coordination score.
+--------------------------------------------------------------
+  STATUS : SUPPORTED
+  n      : 40
+  Note   : Spearman rho=0.750, p=0.0000. Positive rho with p < 0.05 supports H1.
+  Spearman  rho=+0.750, p=0.0000
+
+==============================================================
+H2: Below a believability threshold, coordination fails regardless of other factors (non-linear / threshold effect).
+--------------------------------------------------------------
+  STATUS : SUPPORTED
+  n      : 40
+  Note   : Empirical threshold (all runs below fail): 0.389.
+  Band cutoffs: low ≤ 0.560 < mid ≤ 0.665 < high
+  Low  band: n=14, success_rate=0.29, fail_rate=0.71
+  Mid  band: n=13, success_rate=1.00, fail_rate=0.00
+  High band: n=13, success_rate=1.00, fail_rate=0.00
+  Empirical threshold: 0.389
+
+==============================================================
+H3: Believability increases monotonically: baseline < memory < memory_planning < full.
+--------------------------------------------------------------
+  STATUS : NOT SUPPORTED
+  n      : —
+  Note   : Mean believability does NOT follow the expected monotone order.
+  baseline              mean=0.385  n=10
+  memory                mean=0.561  n=10
+  memory_planning       mean=0.669  n=10
+  full                  mean=0.668  n=10
+  Kruskal-Wallis  H=32.960, p=0.0000, significant=True
+  Monotone in means: False
+    baseline → memory                   ↑ p=0.0001  ✓
+    memory → memory_planning            ↑ p=0.0001  ✓
+    memory_planning → full              ↓ (unexpected) p=0.6473  ✗
+
+==============================================================
+H4: Memory coherence and behavioural consistency are stronger predictors of coordination score than planning plausibility or response naturalness.
+--------------------------------------------------------------
+  STATUS : SUPPORTED
+  n      : —
+  Note   : Top-ranked predictors: ['memory_coherence', 'behavioural_consistency', 'response_naturalness', 'planning_plausibility']. H4 supported: True.
+  Sub-dimension correlations with coordination_score:
+    behavioural_consistency         rho=+0.750, p=0.0000
+    memory_coherence                rho=+0.756, p=0.0000
+    planning_plausibility           rho=+0.535, p=0.0004
+    response_naturalness            rho=+0.608, p=0.0000
+  Spearman ranking : memory_coherence > behavioural_consistency > response_naturalness > planning_plausibility
+  OLS R²           : 0.9998  (n=40)
+    behavioural_consistency         β=-0.0875, p=0.8954
+    memory_coherence                β=+1.2248, p=0.0000
+    planning_plausibility           β=+0.0078, p=0.7165
+    response_naturalness            β=-0.0718, p=0.4188
+  Regression rank  : memory_coherence > behavioural_consistency > response_naturalness > planning_plausibility
+  Regression H4 supported: True
+
+==============================================================
+H5: Individual believability and collective validity decouple in identifiable regimes, quantified by a signed discrepancy metric.
+--------------------------------------------------------------
+  STATUS        : SUPPORTED
+  n             : 40
+  Gap threshold : discrepancy > 0.2
+  Gap cases     : 10
+  Max discrepancy: 0.3885
+  Note          : 10 gap case(s) found (discrepancy > 0.2). Largest: baseline/trial_6 (believability=0.3885, validity=0.0, discrepancy=0.3885).
+  Mean discrepancy by condition:
+    baseline                   +0.3845
+    full                       -0.1654
+    memory                     -0.2722
+    memory_planning            -0.1638
+  Gap cases (believability >> validity):
+    baseline             trial_6     B=0.389  V=0.000  Δ=+0.389
+    baseline             trial_0     B=0.388  V=0.000  Δ=+0.388
+    baseline             trial_2     B=0.386  V=0.000  Δ=+0.386
+    baseline             trial_5     B=0.385  V=0.000  Δ=+0.385
+    baseline             trial_1     B=0.384  V=0.000  Δ=+0.384
+
+==============================================================
